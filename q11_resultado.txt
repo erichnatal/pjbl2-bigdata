@@ -1,0 +1,1 @@
+(('1999', 'Norway', '89_ships_boats_and_other_floating_structures'), 292668800.0)
